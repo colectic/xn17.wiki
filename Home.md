@@ -11,3 +11,6 @@ Re-importats els estils de CSS
 * Maquetació de la pàgina de Webinars.
 * Corregit el funcionament en el desplegament i repleglament del menù principal.
 * Afegit link a Butlletins al footer, header (àrea de les xarxes socials) i al menù principal.
+
+### v1.3-23.10.08 
+* Core de Drupal actualitzat a la versió 7.60.
