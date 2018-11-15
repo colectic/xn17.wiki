@@ -14,3 +14,6 @@ Re-importats els estils de CSS
 
 ### v1.3-23.10.08 
 * Core de Drupal actualitzat a la versió 7.60.
+
+### v1.4-15.11.08 
+* Afegit nou mòdul: 'webform_mailing'.
