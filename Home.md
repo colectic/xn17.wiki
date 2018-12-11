@@ -1,12 +1,12 @@
 # Releases
-## v1
-### v1.0-18.09.28 
-Modificada pàgina d'entitats i publica
 
-### v1.1-18.09.28 
-Re-importats els estils de CSS
+## v1.0-18.09.28 
+* Modificada pàgina d'entitats i publica
 
-### v1.2-18.10.08 
+## v1.1-18.09.28 
+* Re-importats els estils de CSS
+
+## v1.2-18.10.08 
 * Maquetaciò de les pàgines d'Entitats, Agenda d'Entitats i Notícies d'Entitats.
 * Maquetació de la pàgina de Webinars.
 * Corregit el funcionament en el desplegament i repleglament del menù principal.
