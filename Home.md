@@ -24,3 +24,19 @@
 * Creat un nou formulari d'inscripció a un webinar
 * Afegit un nou camp d'imatge a la BBDD per afegir la imatge d'inscripció com a capçalera de la pàgina.
 * Modificacions fetes als estils de les pàgines d'Agenda.
+
+## v1.5-18.12.11
+* Revert estils de bloc d'opinio. Amagat modul wewbinar_mails
+* Corregits alguns desperfectes a la maquetació mobile de la Home.
+* Corregit el responsive (< 480px) de la portada.
+* Des del calendari de la Home, t'envia a la pàgina d'Agenda amb la data que has selccionat prèviament i fa un auto-submit
+* Refactorització de l'arxiu xn17.script.js
+* Desenvolupats novament els menús fixes i el que hi ha com a capçalera de les pàgines, amb suport de cookies i funcionant en qualsevol escenari.
+* Canviat el plantejament del menús fixes i el seu funcionament.
+* Dos contenidors ocults a la page.tpl en comptes de només un. D'aquesta manera estalviem fer appendTo's quan s'està fent scroll a la pàgina i el codi és més senzill.
+* Afegit suport d'estat de menu per cookies.
+* Versió final dels nous menús, sense suport de cookies pels estats (desplegat/replegat).
+* Implementat els menus de Noticies & Recursos a pàgines interiors.
+* Afegits estils pel botó d'edició de l'Entitat.
+* Corregit un margin-bottom que feia que el footer quedés separat del final del document.
+* Corregit l'intercanvi entre el menú Notícies i el menú Recursos a la Homepage
