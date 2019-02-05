@@ -1,5 +1,11 @@
 # Releases
 
+## v1.7-19.02.05
+* **Nova versió responsive**
+* Afegit enllaç extern als monogràfics de portada
+* Modificat el banner de la pàgina de FAQs
+* Correcció d'un enllaç al butlletí "A l'Abast".
+
 ## v1.6-18.12.12
 * Afegits estils CSS per als headings inserits dins el cos del articles de notícies i de recursos.
 
