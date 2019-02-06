@@ -1,5 +1,8 @@
 # Releases
 
+## v1.7.1-19.02.06
+* CSS de filtre "en línia" a l'agenda
+
 ## v1.7-19.02.05
 * **Nova versió responsive**
 * Afegit enllaç extern als monogràfics de portada
