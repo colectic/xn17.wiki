@@ -1,7 +1,8 @@
 # Releases
 
 ## v1.7.2-19.02.28
-* Fix mides caixes
+* Fix mides caixes home i opinió
+* Fix mida destacats home
 
 ## v1.7.1-19.02.06
 * CSS de filtre "en línia" a l'agenda
