@@ -1,5 +1,8 @@
 # Releases
 
+## v1.7.2-19.02.28
+* Fix mides caixes
+
 ## v1.7.1-19.02.06
 * CSS de filtre "en línia" a l'agenda
 
