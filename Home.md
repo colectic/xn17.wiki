@@ -1,5 +1,15 @@
 # Releases
 
+
+## v1.8.0-19.06.07
+* Canvi del link del botó "Publica un esdeveniment" al block del filtres de la pàgina d'Agenda.
+* Modificat l'ample de la columna de la newsletter, sent ara del 100% amb un mínim de 295px
+* Fixat l'ample de la columna dreta a 295px.
+* Forçat l'ample de la imatge de dos banner a la newsletter d'Actualitat.
+* Actualitzat l'enllaç del banner de Voluntariat a la newsletter.
+* Afegit un codi custom al hook_preprocess_html() per afegir una nova class al body, entre dues dates definides (Dia Mundial de la Dona)
+* Afegits els estils SCSS necessaris per afegir un llacet lila al costat del logotip de XN.
+
 ## v1.7.2-19.02.28
 * Fix mides caixes home i opinió
 * Fix mida destacats home
